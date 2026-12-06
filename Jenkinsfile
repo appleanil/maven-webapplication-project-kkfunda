@@ -5,7 +5,7 @@ pipeline {
             steps {
                 echo 'Git Checkout Started'
 
-                git branch: 'main',
+                git branch: 'master',
                     url: 'https://github.com/appleanil/maven-webapplication-project-kkfunda.git'
             }
         }
