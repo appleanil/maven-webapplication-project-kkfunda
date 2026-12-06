@@ -1,6 +1,14 @@
 pipeline {
     agent any
     stages {
+        stage('Git Checkout') {
+            steps {
+                echo 'Git Checkout Started'
+
+                git branch: 'main',
+                    url: 'https://github.com/appleanil/maven-webapplication-project-kkfunda.git'
+            }
+        }
         stage('Build') {
             steps {
                 echo 'Building...'
